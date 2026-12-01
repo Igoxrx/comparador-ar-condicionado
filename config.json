@@ -1,0 +1,149 @@
+{
+  "btu": 12000,
+  "buscas": [
+    "ar condicionado 12000 btus inverter",
+    "ar condicionado split 12000 inverter frio",
+    "midea ecomaster 12000",
+    "lg dual inverter 12000",
+    "tcl breezein 12000",
+    "hisense 12000 inverter"
+  ],
+  "paginas_por_fonte": 2,
+  "pausa_entre_requisicoes_seg": 1.5,
+  "fontes": {
+    "zoom": true,
+    "buscape": true,
+    "amazon": true,
+    "pelando": true,
+    "mercadolivre": true,
+    "telegram": true
+  },
+  "canais_telegram": [
+    "LinksBrazil",
+    "urubupromo",
+    "gatunopromos",
+    "doggopromos"
+  ],
+  "modelos_ideais": [
+    {
+      "nome": "LG Dual Inverter Voice +AI",
+      "marca": "LG",
+      "contem": [
+        "dual inverter"
+      ]
+    },
+    {
+      "nome": "TCL BreezeIN",
+      "marca": "TCL",
+      "contem": [
+        "breezein",
+        "breeze in"
+      ]
+    },
+    {
+      "nome": "Midea AI Ecomaster",
+      "marca": "Midea",
+      "contem": [
+        "ecomaster"
+      ]
+    }
+  ],
+  "nota_minima": 3,
+  "condensadora_redonda": {
+    "linhas": [
+      "airvolution",
+      "air volution",
+      "eco plus"
+    ]
+  },
+  "so_inverter": true,
+  "so_hi_wall": true,
+  "preco_minimo_confiavel": 1300,
+  "fracao_da_mediana_suspeita": 0.6,
+  "marcas": {
+    "recomendada": [
+      "LG",
+      "TCL",
+      "Midea",
+      "Springer Midea",
+      "Gree",
+      "Daikin",
+      "Fujitsu",
+      "Hisense",
+      "Hitachi"
+    ],
+    "cuidado": [
+      "Samsung",
+      "Electrolux",
+      "Elgin",
+      "Consul",
+      "Carrier",
+      "Brastemp",
+      "Vix",
+      "Haier",
+      "Aiwa"
+    ],
+    "evitar": [
+      "Philco",
+      "Britânia",
+      "Agratto",
+      "HQ",
+      "Gallant",
+      "Komeco",
+      "EOS",
+      "Rheem"
+    ]
+  },
+  "dias_post_valido": 4,
+  "aviso_preco": 2000,
+  "aviso_entrega_ate": "2026-12-10",
+  "aviso_urgente": 1800,
+  "aviso_frete_estimado": 150,
+  "aviso_classes": [
+    "recomendada"
+  ],
+  "aviso_post_max_dias": 1,
+  "aviso_direto": true,
+  "_aviso_direto": "false = grava em candidatos.jsonl e o Claude confere frete real antes de avisar; true = manda ntfy direto.",
+  "_aviso": "Com --avisar: ntfy quando um aparelho (marca em aviso_classes, só frio, 220V, preço não suspeito) tem preço x aviso_fator_cartao (o preço da busca costuma ser o do Pix) + frete da loja (aviso_frete_por_loja, senão aviso_frete_estimado) até aviso_preco. Até aviso_urgente vai com prioridade máxima. Fretes vistos em 21/11 para Fortaleza: Amazon Refricril R$225, Engage R$370; ML Frigelar R$114, ClimaRio grátis; Magalu Dufrio R$277, Magalu própria ~R$100. aviso_preco 1960 = abaixo do TCL BreezeIN da Frigelar no ML (R$1.963 no cartão).",
+  "linhas": [
+    "ecomaster pro",
+    "ecomaster",
+    "airvolution lite",
+    "airvolution",
+    "dual inverter voice",
+    "dual inverter",
+    "ai smart inverter",
+    "breezein",
+    "breeze in",
+    "eco plus",
+    "hi efficiency",
+    "eco inverter iii",
+    "eco inverter ii",
+    "windfree",
+    "digital inverter ultra",
+    "digital inverter",
+    "prime air",
+    "springer midea xtreme save",
+    "xtreme save",
+    "g top",
+    "eco garden",
+    "inverter quartzo",
+    "fujitsu inverter"
+  ],
+  "aviso_frete_por_loja": {
+    "Amazon": 225,
+    "Mercado Livre": 114,
+    "Magalu": 100,
+    "Shopee": 100,
+    "Magazine Luiza": 100
+  },
+  "aviso_fator_cartao": {
+    "_padrao": 1.05,
+    "Amazon": 1.05,
+    "Mercado Livre": 1.08,
+    "Magalu": 1.05,
+    "Shopee": 1.0,
+    "Magazine Luiza": 1.05
+  }
+}

@@ -1,0 +1,11 @@
+.env
+*.log
+historico.json
+avisados.json
+candidatos.jsonl
+relatorio.html
+ofertas_lojas.json
+inmetro.json
+__pycache__/
+LEIA-ME.md
+.claude/
